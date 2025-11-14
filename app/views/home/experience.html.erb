@@ -1,0 +1,175 @@
+<style>
+  body {
+    background: #f7f9fb;
+  }
+
+  .timeline-card {
+    position: relative;
+    border-left: 4px solid #0d6efd; /* blue timeline line */
+    border-radius: 0 0.5rem 0.5rem 0.5rem;
+  }
+
+  .timeline-card::before {
+    content: "";
+    position: absolute;
+    left: -10px;
+    top: 20px;
+    width: 16px;
+    height: 16px;
+    background: #0d6efd;
+    border-radius: 50%;
+    border: 3px solid white;
+    box-shadow: 0 0 0 3px #0d6efd33;
+  }
+
+  .section-title-icon {
+    font-size: 1.4rem;
+    color: #0d6efd;
+    vertical-align: middle;
+    margin-right: 8px;
+  }
+
+  .experience-bg {
+    background: white;
+    border-radius: 1rem;
+    padding: 2rem;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.05);
+  }
+</style>
+
+
+<div class="container py-5">
+
+  <h1 class="mb-5 text-center">Experience & Education</h1>
+
+  <div class="row g-4">
+
+    <!-- LEFT COLUMN: EDUCATION -->
+    <div class="col-md-6">
+      <div class="experience-bg">
+
+        <h3 class="mb-4 text-center">
+          <i class="bi bi-mortarboard section-title-icon"></i>
+          Education
+        </h3>
+
+        <!-- Education card -->
+        <div class="card mb-4 shadow-sm timeline-card">
+          <div class="card-body">
+            <h4 class="card-title">
+                <a href="https://www.tvg.edu.lv/lv/aktualitates/jaunumi/" target="_blank" class="text-decoration-none text-primary">
+                    Secondary Education – Talsi State Gymnasium
+                </a>
+            </h4>
+            <p class="text-muted"><i class="bi bi-calendar-event"></i> 2000 – 2008</p>
+            <p>High School</p>
+          </div>
+        </div>
+
+        <div class="card mb-4 shadow-sm timeline-card">
+          <div class="card-body">
+            <h4 class="card-title">
+                <a href="https://www.rtu.lv/en" target="_blank" class="text-decoration-none text-primary">
+                    Bachelor – Riga Technical University
+                </a>
+            </h4>
+            <p class="text-muted"><i class="bi bi-calendar-event"></i> 2008 – 2012</p>
+            <p>Bachelor of Engineering in Electrical Science</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- RIGHT COLUMN: EXPERIENCE -->
+    <div class="col-md-6">
+      <div class="experience-bg">
+
+        <h3 class="mb-4 text-center">
+          <i class="bi bi-briefcase section-title-icon"></i>
+          Work Experience
+        </h3>
+
+        <div class="card mb-4 shadow-sm timeline-card">
+          <div class="card-body">
+            <h4 class="card-title">
+                <a href="https://www.skybill.eu/" target="_blank" class="text-decoration-none text-primary">
+                    IT Software Tester – SKYBill
+                </a>
+            </h4>
+            <p class="text-muted"><i class="bi bi-calendar-event"></i> 2025 – Present</p>
+            <p>
+              Creating Functional and Unit Tests.<br>
+              Working with Docker, Microsoft Business Central, C/AL.
+            </p>
+          </div>
+        </div>
+
+        <div class="card mb-4 shadow-sm timeline-card">
+          <div class="card-body">
+            <h4 class="card-title">
+                <a href="https://app.codelex.io/" target="_blank" class="text-decoration-none text-primary">
+                    Software Developer – Codelex
+                </a>
+            </h4>
+            <p class="text-muted"><i class="bi bi-calendar-event"></i> 2024 – 2025</p>
+            <p>
+              Creating C# projects.<br>
+              Working with Postman, Microsoft SQL Server, creating Unit Tests, using TypeScript.
+            </p>
+          </div>
+        </div>
+
+        <div class="card mb-4 shadow-sm timeline-card">
+          <div class="card-body">
+            <h4 class="card-title">
+                <a href="https://www.solarasistema.lv/" target="_blank" class="text-decoration-none text-primary">
+                    Electrician – AK ELEKTRO
+                </a>
+            </h4>
+            <p class="text-muted"><i class="bi bi-calendar-event"></i> 2021 – 2024</p>
+            <p>
+              Working with electrical cabinets.<br>
+              Mounting wires, adding and replacing components.
+            </p>
+          </div>
+        </div>
+
+        <div class="card mb-4 shadow-sm timeline-card">
+          <div class="card-body">
+            <h4 class="card-title">
+                <a href="https://sadalestikls.lv/lv" target="_blank" class="text-decoration-none text-primary">
+                    Electrician – A/S Sadales Tīkls
+                </a>
+            </h4>
+            <p class="text-muted"><i class="bi bi-calendar-event"></i> 2016 – 2018</p>
+            <p>
+              Inspecting and changing electricity meters.<br>
+              Replacing input protection elements.<br>
+              Working on electricity poles.
+            </p>
+          </div>
+        </div>
+
+        <div class="card mb-4 shadow-sm timeline-card">
+          <div class="card-body">
+            <h4 class="card-title">
+                <a href="https://www.eksistemas.lv/" target="_blank" class="text-decoration-none text-primary">
+                    Warehouse Worker – EK Sistēmas
+                </a>
+            </h4>
+            <p class="text-muted"><i class="bi bi-calendar-event"></i> 2012 – 2016 and 2018 – 2021</p>
+            <p>
+              Forklift operator.<br>
+              Receiving and delivering goods.<br>
+              Working with electrical cabinets.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+

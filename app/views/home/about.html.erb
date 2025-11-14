@@ -1,0 +1,64 @@
+<div class="container py-5">
+  <div class="row justify-content-center">
+    <div class="col-md-6 text-center">
+
+      <!-- Profile Photo -->
+      <%= image_tag "me.jpg",
+                    class: "img-fluid rounded-circle mb-4",
+                    alt: "Profile photo",
+                    style: "max-width: 200px;" %>
+
+      <h1 class="mb-2">Mārtiņš Bērziņš</h1>
+      <p class="text-muted">Simply the best</p>
+
+      <p class="fs-5">
+        <strong>Email:</strong>
+        <a href="mailto:m.berzins09@gmail.com">m.berzins09@gmail.com</a>
+      </p>
+
+      <hr>
+
+      <p class="lead mt-4">
+        I am
+        <strong><%= @age_years %></strong> years,
+        <strong><%= @age_days %></strong> days,
+        <strong id="age-hours"><%= @age_hours %></strong> hours,
+        <strong id="age-minutes"><%= @age_minutes %></strong> minutes,
+        <strong id="age-seconds"><%= @age_seconds %></strong> seconds old.
+        I am always ready to learn new things in my life. After high school, 
+        I chose electrical engineering as my career path, but recently I decided to switch to software development, 
+        as this path seems more appropriate for me. Outside of work, 
+        I enjoy sports activities—my two biggest passions are basketball, 
+        which I have played since I was 7 years old, and table tennis, 
+        which I have played since I was 26.
+
+      </p>
+    </div>
+  </div>
+</div>
+
+<script>
+  let hours = <%= @age_hours %>;
+  let minutes = <%= @age_minutes %>;
+  let seconds = <%= @age_seconds %>;
+
+  setInterval(() => {
+    seconds++;
+
+    if (seconds >= 60) {
+      seconds = 0;
+      minutes++;
+    }
+
+    if (minutes >= 60) {
+      minutes = 0;
+      hours++;
+    }
+
+    // Update the page
+    document.getElementById("age-seconds").textContent = seconds;
+    document.getElementById("age-minutes").textContent = minutes;
+    document.getElementById("age-hours").textContent = hours;
+
+  }, 1000);
+</script>

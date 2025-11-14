@@ -1,0 +1,57 @@
+<div class="container py-5">
+  <div class="text-center">
+    <h1 class="display-4 mb-4">Welcome to My Page</h1>
+    <p class="lead">
+        My name is Mārtiņš, if you want to know me little better you can explore this page.<br>
+        If you get here by accident, then I give you opportunity to play simple number guessing game.<br>
+        Enjoy game!
+        </p>
+  </div>
+
+  <hr class="my-5">
+
+  <div class="row justify-content-center">
+    <div class="col-md-6">
+
+      <div class="card shadow-sm">
+        <div class="card-body text-center">
+
+          <h3 class="mb-3">Number Guessing Game</h3>
+
+          <!-- Game Message -->
+          <p class="fs-5"><strong><%= session[:message] %></strong></p>
+
+          <!-- Show guess count -->
+          <p>Total guesses: <strong><%= session[:guess_count] %></strong></p>
+
+          <!-- Guess Form -->
+          <% if session[:message].include?("Correct!") %>
+            <!-- If user won, show a reset button -->
+            <%= button_to "Play Again", reset_game_path,
+                method: :post,
+                class: "btn btn-success btn-lg mt-3" %>
+          <% else %>
+            <%= form_with url: guess_number_path, method: :post, local: true do |form| %>
+              <div class="mb-3">
+                <%= form.number_field :guess, min: 1, max: 100,
+                      class: "form-control form-control-lg text-center",
+                      placeholder: "Enter your guess" %>
+              </div>
+
+              <%= form.submit "Submit Guess",
+                    class: "btn btn-primary btn-lg w-100" %>
+            <% end %>
+
+            <!-- Reset Button -->
+            <%= button_to "Reset Game", reset_game_path,
+                method: :post,
+                class: "btn btn-outline-danger mt-3 w-100" %>
+          <% end %>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
